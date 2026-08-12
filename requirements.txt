@@ -1,0 +1,10 @@
+# Core solver
+easyocr>=1.7.2          # pretrained OCR (pulls in torch, torchvision, opencv, scikit-image)
+opencv-python-headless>=4.9   # image preprocessing
+numpy>=1.26
+Pillow>=10.0
+requests>=2.31          # fetching captchas from a website
+
+# Optional: only needed for browser_solve.py (screenshot + solve a live JS page).
+# After installing, also run:  python -m playwright install chromium
+# playwright>=1.62

@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Downloaded / generated data
+real/
+dataset/
+samples/
+shots/
+*_clean.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
